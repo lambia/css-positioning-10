@@ -1,0 +1,107 @@
+/* CSS GENERAL UTILITIES - START */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+/* CSS GENERAL UTILITIES - END */
+
+/* CSS LAYOUT UTILITIES - START */
+.container-fluid {
+    width: 100%;
+}
+
+.container-boxed {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.column-70 {
+    width: 70%;
+}
+
+.column-30 {
+    width: 30%;
+}
+
+.flex-align-center {
+    align-items: center;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.image-fluid {
+    width: 100%;
+}
+
+.text-right {
+    text-align: right;
+}
+/* CSS LAYOUT UTILITIES - END */
+
+/* SPECIFIC PAGE ELEMENTS - START */
+header {
+    background-color: orange;
+    color: white;
+}
+
+#header-row {
+    padding: 0.75em 0;
+}
+
+main {
+    padding: 3em 0;
+}
+
+.card-spacer {
+    /* questo contenitore mi crea lo spazio in cui contenere la card
+    invece di usarlo subito, lascio del padding, per creare lo spazio tra le card
+    la card vera e propria è all'interno (.card) */
+    /* nota: come posso evitare questo contenitore usando gap sulla row? */
+    width: 33%;
+    padding: 0.5em;
+}
+
+.card {
+    background-color: antiquewhite;
+    position: relative;
+}
+
+.card > img {
+    width: 100%;
+}
+
+.label {
+    position: absolute;
+    top: 1em;
+    right: 0px;
+    background: gray;
+    color: white;
+    padding: 0.25em 0.5em 0.25em 0.75em;
+}
+
+.label-discount {
+    background: crimson;
+}
+
+.label-end {
+    background: green;
+}
+/* SPECIFIC PAGE ELEMENTS - END */
+
+
+
+
+
+

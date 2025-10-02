@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header boxato, senza nessuna altezza dichiarata, centrato verticalmente -->
+    <header>
+        <div class="container-boxed">
+            <div class="row flex-align-center" id="header-row">
+                <div class="column-30">
+                    <img class="image-fluid" src="./img/logo.png" alt="">
+                </div>
+                <div class="column-70 text-right">LINK</div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="container-boxed">
+            <div class="row flex-wrap">
+
+                <!-- Ogni card ha un'immagine che prende il 100% della larghezza -->
+                <!-- .card-spacer serve a dividere gli spazi (v. css rigo 67) -->
+                <!-- Allineo l'etichetta al contenitore .card -->
+                <div class="card-spacer">
+                    <div class="card">
+                        <img src="./img/headphones.jpg" alt="">
+                        <span class="label label-discount">In offerta</span>
+                        <h2>Nome prodotto</h2>
+                    </div>
+                </div>
+
+                <div class="card-spacer">
+                    <div class="card">
+                        <img src="./img/headphones.jpg" alt="">
+                        <h2>Nome prodotto</h2>
+                    </div>
+                </div>
+
+                <div class="card-spacer">
+                    <div class="card">
+                        <img src="./img/headphones.jpg" alt="">
+                        <span class="label label-end">fine serie!</span>
+                        <h2>Nome prodotto</h2>
+                    </div>
+                </div>
+
+                <div class="card-spacer">
+                    <div class="card">
+                        <img src="./img/headphones.jpg" alt="">
+                        <h2>Nome prodotto</h2>
+                    </div>
+                </div>
+
+                <div class="card-spacer">
+                    <div class="card">
+                        <img src="./img/headphones.jpg" alt="">
+                        <span class="label label-end">fine serie!</span>
+                        <h2>Nome prodotto</h2>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
