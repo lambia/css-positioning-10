@@ -100,8 +100,18 @@ main {
 }
 /* SPECIFIC PAGE ELEMENTS - END */
 
+/* BONUS EXAMPLE HOVER */
+.padre {
+    background: crimson;
+    padding: 1em;
+}
 
+/* quando c'è hover sul padre, lo modifico */
+.padre:hover {
+    background: orange;
+}
 
-
-
-
+/* quando c'è hover sul padre, modifico un altro elemento (deve essere al suo interno!) */
+.padre:hover .figlio {
+    color: white;
+}
